@@ -12,11 +12,11 @@ I build networks in labs, break them on purpose, and document how I fixed them. 
 - Connecting programming with networking through practical labs and, over time, network automation
 
 ### 🐍 Python learning & projects
-**Recently completed:** [Build a Movie Ticket Booking Calculator](https://github.com/Ronique-TheYoungTech/freecodecamp-python/tree/main/05-movie-ticket-booking-calculator) — a guided freeCodeCamp workshop practicing variables, Boolean comparisons, and conditional logic with `if` statements.
+**Recently completed:** [Build a Movie Ticket Booking Calculator](https://github.com/Ronique-TheYoungTech/freecodecamp-python/tree/main/06-movie-ticket-booking-calculator) — a guided freeCodeCamp workshop practicing variables, Boolean comparisons, and conditional logic with `if` statements.
 
 This project also gave me hands-on debugging practice: identifying and correcting indentation and syntax errors, checking the expected behavior, and documenting the learning process with screenshots.
 
-**Currently in progress:** [Build a Travel Weather Planner](https://www.freecodecamp.org/learn/python-v9/lab-travel-weather-planner/build-a-travel-weather-planner) — a freeCodeCamp Python lab focused on using conditional statements to determine whether commuting is possible based on weather conditions, travel distance, and vehicle availability. I have started the lab and am working through its user stories and tests.
+**Currently in progress:** [Build a Travel Weather Planner](https://github.com/Ronique-TheYoungTech/freecodecamp-python/tree/main/07-travel-weather-planner) — a freeCodeCamp Python lab focused on using conditional statements to determine whether commuting is possible based on weather conditions, travel distance, and vehicle availability. I have started the lab and am working through its user stories and tests.
 
 My Python repository tracks each workshop with source code, step-by-step notes, and evidence of passing tests. I'm continuing through the Python curriculum; this is a learning portfolio, not a claim of advanced Python or production automation experience.
 
