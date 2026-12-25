@@ -8,7 +8,7 @@ I build networks in labs, break them on purpose, and document how I fixed them. 
 - Renewing my **Cisco CCNA** and studying for **CompTIA Security+**
 - Building the **APEX Lab Ladder** in [netlab-core](https://github.com/Ronique-TheYoungTech/netlab-core): VLANs, trunking, switch security, and more on Containerlab
 - Developing Python fundamentals through the [freeCodeCamp Python project log](https://github.com/Ronique-TheYoungTech/freecodecamp-python)
-- Currently working through freeCodeCamp's **Build a Travel Weather Planner** lab, applying conditional statements to evaluate commuting decisions based on weather, travel distance, and vehicle availability
+- Currently working through freeCodeCamp's **Build a Python Photo Gallery** workshop
 - Connecting programming with networking through practical labs and, over time, network automation
 
 ### 🐍 Python learning & projects
@@ -16,12 +16,12 @@ I build networks in labs, break them on purpose, and document how I fixed them. 
 
 This project also gave me hands-on debugging practice: identifying and correcting indentation and syntax errors, checking the expected behavior, and documenting the learning process with screenshots.
 
-**Currently in progress:** [Build a Travel Weather Planner](https://github.com/Ronique-TheYoungTech/freecodecamp-python/tree/main/07-travel-weather-planner) — a freeCodeCamp Python lab focused on using conditional statements to determine whether commuting is possible based on weather conditions, travel distance, and vehicle availability. I have started the lab and am working through its user stories and tests.
+**Currently in progress:** [Build a Python Photo Gallery](https://github.com/Ronique-TheYoungTech/freecodecamp-python/tree/main/01-python-photo-gallery) — a guided freeCodeCamp workshop that displays a photo gallery in the terminal. Step 1 is passed. The Travel Weather Planner lab is still ahead of me.
 
 My Python repository tracks each workshop with source code, step-by-step notes, and evidence of passing tests. I'm continuing through the Python curriculum; this is a learning portfolio, not a claim of advanced Python or production automation experience.
 
 ### 🧰 Tools & skills
-**Networking:** TCP/IP, subnetting, VLANs, 802.1Q, inter-VLAN routing, DHCP snooping, ARP inspection, port security, IPv6  
+**Networking:** TCP/IP, subnetting, VLANs, 802.1Q, inter-VLAN routing, DHCP snooping, IPv6  
 **Lab platforms:** Containerlab, Docker, WSL2/Ubuntu, Cisco Packet Tracer, Wireshark  
 **Programming & automation foundations:** Python, Jinja2 templates, Bash, Git  
 **Support:** Windows 10/11, Active Directory, Microsoft 365
